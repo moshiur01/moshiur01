@@ -66,13 +66,16 @@
 ### 🛠️ Tech stack
 
 <p align="center">
+  <img src="assets/gsap.svg" width="300" alt="GSAP, my motion toolkit" />
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&perline=8" alt="Frontend" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,mongodb,postgres,vitest&perline=8" alt="Backend, data and testing" /><br/>
   <img src="https://skillicons.dev/icons?i=cloudflare,git,vercel,postman&perline=8" alt="Tools" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GSAP-88ce02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
   <img src="https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL2" />
   <img src="https://img.shields.io/badge/Shadcn%2Fui-111111?style=flat-square&logo=shadcnui&logoColor=white" alt="Shadcn/ui" />
   <img src="https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
@@ -104,20 +107,14 @@ Daffodil International University · January 2020 - March 2024 · **CGPA: 3.83**
 
 ---
 
-### 🐍 Contribution snake
+### 📈 Commit timeline
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moshiur01/moshiur01/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moshiur01/moshiur01/output/github-snake.svg" />
-    <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/moshiur01/moshiur01/output/github-snake.svg" />
-  </picture>
-</p>
+<img src="https://raw.githubusercontent.com/moshiur01/moshiur01/output/commit-timeline.svg" width="100%" alt="My GitHub contributions over the last 52 weeks" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=moshiur01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9eff6a,40:14532d,100:0b1f1a&height=110&section=footer" alt="" />
-</p>
+<a href="https://moshiur.is-a.dev/">
+  <img src="assets/footer.svg" width="100%" alt="Let's build something. moshiur.is-a.dev" />
+</a>
