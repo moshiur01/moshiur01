@@ -1,108 +1,135 @@
-## Assalamualaikum, I am Moshiur Rahman
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f1a,60:14532d,100:9eff6a&height=210&section=header&text=Moshiur%20Rahman&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Dhaka%2C%20Bangladesh&descSize=18&descAlignY=58&animation=fadeIn" alt="Moshiur Rahman, Full Stack Developer" />
+</p>
 
-* 🏠 A **Full Stack Developer** from Bangladesh <img src="https://png.pngtree.com/png-vector/20221118/ourmid/pngtree-vintage-bangladesh-flag-in-brush-stroke-png-image_6469214.png" width="30"/>
-* 💼 Working as a **Frontend Developer at [StaticMania](https://staticmania.com/)** since August 2024
-* 🚀 2+ years building web products with **Next.js, TypeScript and MongoDB**, including a template marketplace with its own auth and Stripe payments
-* 💬 Ask me about Next.js, React, TypeScript, Node.js, MongoDB, PostgreSQL, Stripe, Tailwind CSS, GSAP and WebGL2
-* 🎨 I enjoy building interactive, animation-driven web experiences with smooth scrolling, micro-interactions and scalable UI systems
-* 🔖 I like to play games or read books in my free time
+<p align="center">
+  <a href="https://moshiur.is-a.dev/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=9EFF6A&center=true&vCenter=true&width=620&lines=Assalamualaikum!+I+build+web+products+end+to+end.;Next.js+%C2%B7+TypeScript+%C2%B7+MongoDB;Auth%2C+Stripe+payments+and+secure+downloads;WebGL2+%C2%B7+GSAP+%C2%B7+motion+that+feels+good" alt="Typing intro" />
+  </a>
+</p>
 
-### Knock me at
+<p align="center">
+  <a href="https://moshiur.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-0b1f1a?style=for-the-badge&logo=googlechrome&logoColor=9eff6a" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/moshiur-rahman-akash/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:moshiur.ra01@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/moshiur_rahman0"><img src="https://img.shields.io/badge/Telegram-0866ff?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://leetcode.com/u/moshiur0/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+</p>
 
-[![Email](https://img.shields.io/badge/moshiur_rahman-ea4335?style=flat\&logo=gmail\&logoColor=white)](mailto:moshiur.ra01@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/moshiur_rahman-0a66c2?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/moshiur-rahman-akash/)
-[![Telegram](https://img.shields.io/badge/moshiur_rahman-0866ff?style=flat\&logo=telegram\&logoColor=white)](https://t.me/moshiur_rahman0)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat\&logo=google-chrome\&logoColor=white)](https://moshiur.is-a.dev/)
+---
 
-### Technologies
+### 👋 About me
 
-- Front-end Development<br>
-  ![](https://img.shields.io/badge/JavaScript-e7a328?style=flat&logo=javascript&logoColor=white)
-  ![](https://img.shields.io/badge/TypeScript-3178c6?style=flat&logo=typescript&logoColor=white)
-  ![](https://img.shields.io/badge/ReactJS-087ea4?style=flat&logo=react&logoColor=white)
-  ![](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-  ![](https://img.shields.io/badge/React_Router-ca4245?style=flat&logo=reactrouter&logoColor=white)
-  ![](https://img.shields.io/badge/Tailwind_CSS-06b6d4?style=flat&logo=tailwindcss&logoColor=white)
-  ![](https://img.shields.io/badge/Shadcn%2Fui-111111?style=flat&logo=shadcnui&logoColor=white)
-  ![](https://img.shields.io/badge/GSAP-88ce02?style=flat&logo=gsap&logoColor=white)
-  ![](https://img.shields.io/badge/WebGL2-990000?style=flat&logo=webgl&logoColor=white)
-  ![](https://img.shields.io/badge/Swiper-6332f6?style=flat&logo=swiper&logoColor=white)
-  ![](https://img.shields.io/badge/Redux_Toolkit-764abc?style=flat&logo=redux&logoColor=white)
-  ![](https://img.shields.io/badge/React_Hook_Form-ec5990?style=flat&logo=reacthookform&logoColor=white)
+- 💼 **Frontend Developer at [StaticMania](https://staticmania.com/)** since August 2024
+- 🚀 2+ years building web products with **Next.js, TypeScript and MongoDB**, including a template marketplace with its own auth and Stripe payments
+- 🎨 I love interactive, animation-driven interfaces: smooth scrolling, micro-interactions, WebGL
+- 💬 Ask me about Next.js, React, Node.js, MongoDB, PostgreSQL, Stripe, Tailwind CSS, GSAP and WebGL2
+- 🎮 Free time = games or a good book
 
-- Back-end Development<br>
-  ![](https://img.shields.io/badge/Node.js-3c823b?style=flat&logo=nodedotjs&logoColor=white)
-  ![](https://img.shields.io/badge/Next.js_API_Routes-000000?style=flat&logo=nextdotjs&logoColor=white)
-  ![](https://img.shields.io/badge/Express.js-ffffff?style=flat&logo=express&logoColor=black)
-  ![](https://img.shields.io/badge/REST_APIs-0096d6?style=flat&logo=openapiinitiative&logoColor=white)
-  ![](https://img.shields.io/badge/Mongoose-a13939?style=flat&logo=mongoose&logoColor=white)
-  ![](https://img.shields.io/badge/JWT_Auth-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-  ![](https://img.shields.io/badge/Stripe-635bff?style=flat&logo=stripe&logoColor=white)
-  ![](https://img.shields.io/badge/Zod-274d82?style=flat&logo=zod&logoColor=white)
+---
 
-- Databases<br>
-  ![](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-  ![](https://img.shields.io/badge/PostgreSQL-31648c?style=flat&logo=postgresql&logoColor=white)
-  ![](https://img.shields.io/badge/MySQL-4479a1?style=flat&logo=mysql&logoColor=white)
-  ![](https://img.shields.io/badge/Prisma-274d82?style=flat&logo=prisma&logoColor=white)
+### ✨ Featured work
 
-- Testing<br>
-  ![](https://img.shields.io/badge/Vitest-6e9f18?style=flat&logo=vitest&logoColor=white)
-  ![](https://img.shields.io/badge/Playwright-2ead33?style=flat&logo=playwright&logoColor=white)
-  ![](https://img.shields.io/badge/Accessibility_Testing-111111?style=flat&logo=googlechrome&logoColor=white)
+<p align="center">
+  <a href="https://www.pixels71.com/loopframe">
+    <img src="assets/loopframe.gif" width="420" alt="Loopframe card tunnel animation rendered with WebGL2" />
+  </a>
+</p>
 
-- Tools<br>
-  ![](https://img.shields.io/badge/Git-f05032?style=flat&logo=git&logoColor=white)
-  ![](https://img.shields.io/badge/Cloudflare_R2-f38020?style=flat&logo=cloudflare&logoColor=white)
-  ![](https://img.shields.io/badge/Vercel-292e3c?style=flat&logo=vercel&logoColor=white)
-  ![](https://img.shields.io/badge/Netlify-00c7b7?style=flat&logo=netlify&logoColor=white)
-  ![](https://img.shields.io/badge/Firebase-ffa610?style=flat&logo=firebase&logoColor=white)
-  ![](https://img.shields.io/badge/Postman-F76935?style=flat&logo=postman&logoColor=white)
-  ![](https://img.shields.io/badge/Husky-2b2b2b?style=flat&logo=husky&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.pixels71.com/loopframe"><img src="assets/loopframe.jpg" alt="Loopframe editor" /></a>
+      <h4>🎬 <a href="https://www.pixels71.com/loopframe">Loopframe</a></h4>
+      <sub><b>Browser motion editor</b></sub><br/>
+      WebGL2 renderer for 3D card loops with in-browser video export using WebCodecs. Keyframe timeline, undo/redo, and post effects like bloom, grain and depth blur. Paid export credits use MongoDB transactions that prevent double spending.<br/><br/>
+      <code>Next.js</code> <code>React 19</code> <code>TypeScript</code> <code>WebGL2</code> <code>WebCodecs</code> <code>MongoDB</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.pixels71.com/"><img src="assets/pixels71.jpg" alt="Pixels71 template marketplace" /></a>
+      <h4>🛒 <a href="https://www.pixels71.com/">Pixels71</a></h4>
+      <sub><b>Template marketplace</b></sub><br/>
+      Storefront, user dashboard and admin panel with Next.js 16 and Server Components. API routes and MongoDB models with JWT auth and refresh-token rotation. Stripe Checkout with idempotent webhooks and private template downloads from Cloudflare R2.<br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>Node.js</code> <code>MongoDB</code> <code>Stripe</code> <code>Cloudflare R2</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tween-ui.staticmania.com/"><img src="assets/tween-ui.jpg" alt="Tween UI component library" /></a>
+      <h4>🧩 <a href="https://tween-ui.staticmania.com/">Tween UI</a> · <a href="https://github.com/StaticMania/tween-ui">GitHub</a></h4>
+      <sub><b>Open source</b></sub><br/>
+      Animated React components and blocks built with GSAP and Tailwind CSS. Developers copy the source into their project, with no package to install.<br/><br/>
+      <code>React</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>GSAP</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌱 More open source</h4>
+      <b><a href="https://github.com/StaticMania/keep-vue">Keep Vue</a></b>: a Vue.js component library ported from Keep React, with 40+ customizable UI components. <a href="https://keepvue.vercel.app/docs/getting-started/introduction/">Live Demo</a><br/><br/>
+      <b><a href="https://github.com/StaticMania/keep-react">Keep React</a></b>: an open-source React UI library I help maintain.
+      <h4>🏆 ThemeForest templates</h4>
+      <b><a href="https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421">Nexsas</a></b>: SaaS template with 43+ websites. Featured, ranked top 2 for 5 months.<br/>
+      <b><a href="https://themeforest.net/item/solyd-solar-energy-greentech-html-template/64409190">Solyd</a></b>: solar energy and green-tech template.<br/>
+      <b><a href="https://themeforest.net/item/optimai-ai-agency-technology-tailwind-template/63575434">OptimAI</a></b>: AI agency template with Three.js and Lenis.
+    </td>
+  </tr>
+</table>
 
-### Languages
+---
 
-<img src="https://skillicons.dev/icons?i=c,cpp,js,ts" height="30"/>
+### 🛠️ Tech stack
 
-### Competitive Programming
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,threejs,vite&perline=8" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma,vitest,cloudflare&perline=8" alt="Backend, data and testing" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,vercel,netlify,firebase,postman,c,cpp&perline=8" alt="Tools and languages" />
+</p>
 
-[![](https://img.shields.io/badge/LeetCode-FFA116?style=flat\&logo=leetcode\&logoColor=white)](https://leetcode.com/u/moshiur0/)
+<p align="center">
+  <img src="https://img.shields.io/badge/GSAP-88ce02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
+  <img src="https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL2" />
+  <img src="https://img.shields.io/badge/Shadcn%2Fui-111111?style=flat-square&logo=shadcnui&logoColor=white" alt="Shadcn/ui" />
+  <img src="https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+  <img src="https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Zod-274d82?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/Mongoose-a13939?style=flat-square&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://img.shields.io/badge/Playwright-2ead33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+</p>
 
-### Experience
+---
 
-**[StaticMania](https://staticmania.com/) — Frontend Developer**
-*August 2024 - Present*
+### 💼 Experience
 
-* Integrated auth, Stripe payments and secure downloads into the **[Pixels71](https://www.pixels71.com/)** template marketplace.
-* Created **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)** and more ThemeForest templates. Nexsas was featured and ranked top 2 for 5 months.
-* Launched **Tween UI** and **[Keep Vue](https://github.com/StaticMania/keep-vue)** as open-source projects, and maintain **[Keep React](https://github.com/StaticMania/keep-react)**.
-* Shipped 10+ production sites and UI components for SaaS, agency, startup and enterprise clients, accessible, responsive and tested across browsers and devices.
+**[StaticMania](https://staticmania.com/)** · Frontend Developer · *August 2024 - Present*
 
-### Featured Projects
+- Integrated auth, Stripe payments and secure downloads into the **[Pixels71](https://www.pixels71.com/)** template marketplace.
+- Created **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)** and more ThemeForest templates. Nexsas was featured and ranked top 2 for 5 months.
+- Launched **Tween UI** and **Keep Vue** as open-source projects, and maintain **Keep React**.
+- Shipped 10+ production sites and UI components for SaaS, agency, startup and enterprise clients, accessible, responsive and tested across browsers and devices.
 
-* **[Pixels71](https://www.pixels71.com/)** (template marketplace): Built the storefront, user dashboard and admin panel with Next.js 16 and Server Components. Designed the API routes and MongoDB models with JWT auth and refresh-token rotation, and integrated Stripe Checkout with idempotent webhooks and private template downloads from Cloudflare R2.
-  `Next.js` `TypeScript` `Tailwind CSS` `Node.js` `MongoDB` `Stripe` `Cloudflare R2`
-* **[Loopframe](https://www.pixels71.com/loopframe)** (browser motion editor): Built a WebGL2 renderer for 3D card loops with in-browser video export using WebCodecs. Added a keyframe timeline, undo/redo and post effects like bloom, grain and depth blur. Paid export credits use MongoDB transactions that prevent double spending.
-  `Next.js` `React 19` `TypeScript` `WebGL2` `WebCodecs` `MongoDB`
-
-### Open Source Projects
-
-* **[Tween UI](https://github.com/StaticMania/tween-ui):** An open-source collection of animated React components and blocks built with GSAP and Tailwind CSS. Developers copy the source into their project, with no package to install. [Live Demo](https://tween-ui.staticmania.com/)
-* **[Keep Vue](https://github.com/StaticMania/keep-vue):** An open-source Vue.js component library ported from Keep React, with 40+ customizable UI components. [Live Demo](https://keepvue.vercel.app/docs/getting-started/introduction/)
-
-### Team Projects
-
-* **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421):** A scalable SaaS template with 43+ websites, built with Next.js, React, Tailwind CSS and TypeScript, with GSAP animations, smooth scrolling and micro-interactions. Featured on ThemeForest and ranked top 2 for 5 months. [Live Preview](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)
-* **Solyd:** A solar energy and green-tech website template with responsive, SEO-friendly, performance-focused layouts, built with Tailwind CSS and GSAP. [Live Preview](https://themeforest.net/item/solyd-solar-energy-greentech-html-template/64409190)
-* **OptimAI:** An AI agency and technology template built with Vite and Tailwind CSS, with GSAP animations, Three.js and Lenis smooth scrolling. [Live Preview](https://themeforest.net/item/optimai-ai-agency-technology-tailwind-template/63575434)
-
-### Education
+<details>
+<summary><b>🎓 Education</b></summary>
+<br/>
 
 **B.Sc. in Computer Science and Engineering**
-Daffodil International University | January 2020 - March 2024 | **CGPA: 3.83**
+Daffodil International University · January 2020 - March 2024 · **CGPA: 3.83**
 
-### GitHub Visitors
+</details>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=moshiur01&label=Profile%20Views&color=0e75b6&style=flat" alt="Moshiur Rahman profile views" />
+---
+
+### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moshiur01/moshiur01/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moshiur01/moshiur01/output/github-snake.svg" />
+    <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/moshiur01/moshiur01/output/github-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=moshiur01&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9eff6a,40:14532d,100:0b1f1a&height=110&section=footer" alt="" />
 </p>
