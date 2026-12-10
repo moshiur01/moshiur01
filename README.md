@@ -1,19 +1,13 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f1a,60:14532d,100:9eff6a&height=210&section=header&text=Moshiur%20Rahman&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Dhaka%2C%20Bangladesh&descSize=18&descAlignY=58&animation=fadeIn" alt="Moshiur Rahman, Full Stack Developer" />
-</p>
+<a href="https://moshiur.is-a.dev/">
+  <img src="assets/header.svg" width="100%" alt="Moshiur Rahman, Full Stack Developer at StaticMania, Dhaka, Bangladesh" />
+</a>
 
 <p align="center">
-  <a href="https://moshiur.is-a.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=620&lines=Assalamualaikum!+I+build+web+products+end+to+end.;Next.js+%C2%B7+TypeScript+%C2%B7+MongoDB;Auth%2C+Stripe+payments+and+secure+downloads;WebGL2+%C2%B7+GSAP+%C2%B7+motion+that+feels+good" alt="Typing intro" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://moshiur.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-0b1f1a?style=for-the-badge&logo=googlechrome&logoColor=9eff6a" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/moshiur-rahman-akash/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:moshiur.ra01@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://t.me/moshiur_rahman0"><img src="https://img.shields.io/badge/Telegram-0866ff?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://leetcode.com/u/moshiur0/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://moshiur.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-06100d?style=for-the-badge&logo=googlechrome&logoColor=9eff6a" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/moshiur-rahman-akash/"><img src="https://img.shields.io/badge/LinkedIn-06100d?style=for-the-badge&logo=linkedin&logoColor=9eff6a" alt="LinkedIn" /></a>
+  <a href="mailto:moshiur.ra01@gmail.com"><img src="https://img.shields.io/badge/Email-06100d?style=for-the-badge&logo=gmail&logoColor=9eff6a" alt="Email" /></a>
+  <a href="https://t.me/moshiur_rahman0"><img src="https://img.shields.io/badge/Telegram-06100d?style=for-the-badge&logo=telegram&logoColor=9eff6a" alt="Telegram" /></a>
+  <a href="https://leetcode.com/u/moshiur0/"><img src="https://img.shields.io/badge/LeetCode-06100d?style=for-the-badge&logo=leetcode&logoColor=9eff6a" alt="LeetCode" /></a>
 </p>
 
 ---
@@ -29,12 +23,6 @@
 ---
 
 ### ✨ Featured work
-
-<p align="center">
-  <a href="https://www.pixels71.com/loopframe">
-    <img src="assets/loopframe.gif" width="420" alt="Loopframe card tunnel animation rendered with WebGL2" />
-  </a>
-</p>
 
 <table>
   <tr>
