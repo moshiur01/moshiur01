@@ -104,5 +104,5 @@ Daffodil International University | January 2020 - March 2024 | **CGPA: 3.83**
 ### GitHub Visitors
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=moshiur0&label=Profile%20Views&color=0e75b6&style=flat" alt="Moshiur Rahman profile views" />
+  <img src="https://komarev.com/ghpvc/?username=moshiur01&label=Profile%20Views&color=0e75b6&style=flat" alt="Moshiur Rahman profile views" />
 </p>
