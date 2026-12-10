@@ -74,7 +74,7 @@
 *August 2024 - Present*
 
 * Integrated auth, Stripe payments and secure downloads into the **[Pixels71](https://www.pixels71.com/)** template marketplace.
-* Created **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)** and more ThemeForest templates. Nexsas was featured and ranked top 2 for 5 months. [Live Preview](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)
+* Created **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)** and more ThemeForest templates. Nexsas was featured and ranked top 2 for 5 months.
 * Launched **Tween UI** and **[Keep Vue](https://github.com/StaticMania/keep-vue)** as open-source projects, and maintain **[Keep React](https://github.com/StaticMania/keep-react)**.
 * Shipped 10+ production sites and UI components for SaaS, agency, startup and enterprise clients, accessible, responsive and tested across browsers and devices.
 
