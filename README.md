@@ -1,5 +1,5 @@
 <a href="https://moshiur.is-a.dev/">
-  <img src="assets/header.svg?v=3" width="100%" alt="Moshiur Rahman, Full Stack Developer at StaticMania, Dhaka, Bangladesh" />
+  <img src="assets/hero.svg" width="100%" alt="Moshiur Rahman, Full Stack Developer at StaticMania, Dhaka, Bangladesh" />
 </a>
 
 <p align="center">
