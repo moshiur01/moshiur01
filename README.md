@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://moshiur.is-a.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=9EFF6A&center=true&vCenter=true&width=620&lines=Assalamualaikum!+I+build+web+products+end+to+end.;Next.js+%C2%B7+TypeScript+%C2%B7+MongoDB;Auth%2C+Stripe+payments+and+secure+downloads;WebGL2+%C2%B7+GSAP+%C2%B7+motion+that+feels+good" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=620&lines=Assalamualaikum!+I+build+web+products+end+to+end.;Next.js+%C2%B7+TypeScript+%C2%B7+MongoDB;Auth%2C+Stripe+payments+and+secure+downloads;WebGL2+%C2%B7+GSAP+%C2%B7+motion+that+feels+good" alt="Typing intro" />
   </a>
 </p>
 
