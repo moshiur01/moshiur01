@@ -74,7 +74,7 @@
 *August 2024 - Present*
 
 * Integrated auth, Stripe payments and secure downloads into the **[Pixels71](https://www.pixels71.com/)** template marketplace.
-* Created **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)** and more ThemeForest templates. Nexsas was featured and ranked top 2 for 5 months.
+* Created **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)** and more ThemeForest templates. Nexsas was featured and ranked top 2 for 5 months. [Live Preview](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)
 * Launched **Tween UI** and **[Keep Vue](https://github.com/StaticMania/keep-vue)** as open-source projects, and maintain **[Keep React](https://github.com/StaticMania/keep-react)**.
 * Shipped 10+ production sites and UI components for SaaS, agency, startup and enterprise clients, accessible, responsive and tested across browsers and devices.
 
@@ -92,7 +92,7 @@
 
 ### Team Projects
 
-* **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421):** A scalable SaaS template with 43+ websites, built with Next.js, React, Tailwind CSS and TypeScript, with GSAP animations, smooth scrolling and micro-interactions. Featured on ThemeForest and ranked top 2 for 5 months.
+* **[Nexsas](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421):** A scalable SaaS template with 43+ websites, built with Next.js, React, Tailwind CSS and TypeScript, with GSAP animations, smooth scrolling and micro-interactions. Featured on ThemeForest and ranked top 2 for 5 months. [Live Preview](https://themeforest.net/item/nextsaas-saas-software-startup-nextjs-template/59610421)
 * **Solyd:** A solar energy and green-tech website template with responsive, SEO-friendly, performance-focused layouts, built with Tailwind CSS and GSAP. [Live Preview](https://themeforest.net/item/solyd-solar-energy-greentech-html-template/64409190)
 * **OptimAI:** An AI agency and technology template built with Vite and Tailwind CSS, with GSAP animations, Three.js and Lenis smooth scrolling. [Live Preview](https://themeforest.net/item/optimai-ai-agency-technology-tailwind-template/63575434)
 
