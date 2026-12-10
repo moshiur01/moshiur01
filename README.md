@@ -78,9 +78,9 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,threejs,vite&perline=8" alt="Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma,vitest,cloudflare&perline=8" alt="Backend, data and testing" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,vercel,netlify,firebase,postman,c,cpp&perline=8" alt="Tools and languages" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&perline=8" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,postgres,vitest&perline=8" alt="Backend, data and testing" /><br/>
+  <img src="https://skillicons.dev/icons?i=cloudflare,git,vercel,postman&perline=8" alt="Tools" />
 </p>
 
 <p align="center">
