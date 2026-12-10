@@ -112,8 +112,7 @@ Daffodil International University · January 2020 - March 2024 · **CGPA: 3.83**
 <img src="https://raw.githubusercontent.com/moshiur01/moshiur01/output/commit-timeline.svg" width="100%" alt="My GitHub contributions over the last 52 weeks" />
 
 <p align="center">
-  <img src="assets/visitor.svg" height="40" alt="You are visitor number" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=moshiur01.moshiur01&left_color=%2306100d&right_color=%231f7a3a&left_text=%E2%97%89%20LIVE" height="40" alt="Profile visitors" />
+  <img src="assets/visitor.svg" alt="You are visitor number" /><img src="https://visitor-badge.laobi.icu/badge?page_id=moshiur01.moshiur01&left_color=%2306100d&right_color=%231f7a3a&left_text=%E2%80%8B" alt="Profile visitors" />
 </p>
 
 <a href="https://moshiur.is-a.dev/">
