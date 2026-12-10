@@ -66,7 +66,7 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&perline=8" alt="Frontend" /><img src="assets/gsap.svg?v=2" alt="GSAP" /><br/>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&perline=8" alt="Frontend" /><img src="assets/skill-gsap.svg" alt="GSAP" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,mongodb,postgres,vitest&perline=8" alt="Backend, data and testing" /><br/>
   <img src="https://skillicons.dev/icons?i=cloudflare,git,vercel,postman&perline=8" alt="Tools" />
 </p>
@@ -108,7 +108,7 @@ Daffodil International University · January 2020 - March 2024 · **CGPA: 3.83**
 <img src="https://raw.githubusercontent.com/moshiur01/moshiur01/output/commit-timeline.svg" width="100%" alt="My GitHub contributions over the last 52 weeks" />
 
 <p align="center">
-  <img src="assets/visitor.svg?v=2" alt="Thanks for stopping by, visitor number" /><img src="https://hits.sh/github.com/moshiur01.svg?style=for-the-badge&label=%E2%86%92&labelColor=%2306100d&color=%239eff6a" alt="Profile visitors" />
+  <img src="assets/visitor-ticket.svg" alt="Thanks for stopping by, visitor number" /><img src="https://hits.sh/github.com/moshiur01.svg?style=for-the-badge&label=%E2%86%92&labelColor=%2306100d&color=%239eff6a" alt="Profile visitors" />
 </p>
 
 <a href="https://moshiur.is-a.dev/">
